@@ -9,5 +9,5 @@ javac -encoding UTF-8 -d out src\liga\Main.java src\liga\modelo\*.java src\liga\
 java -cp out liga.Main
 ```
 
-El programa genera octavos, cuartos, semifinal y final mediante emparejamiento recursivo.
+El programa genera octavos, cuartos, semifinal y final
 Guarda y carga el estado completo en `torneo.ser`.
